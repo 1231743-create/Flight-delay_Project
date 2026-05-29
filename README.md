@@ -6,3 +6,5 @@
 - Taleed Malaki _1231743
 - Enas Alkalayleh _1230670
 - Nermeen Ziad _1230404
+## Data set:
+-> https://www.kaggle.com/datasets/sriharshaeedala/airline-delay
